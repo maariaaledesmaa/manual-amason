@@ -1,0 +1,76 @@
+# Índice del manual (RNF-10). estado: borrador | revisado | provisional | pendiente
+version: "0.1"
+fecha: "2026-12-14"
+capitulos:
+  - id: introduccion
+    titulo: Introducción
+    carpeta: 00-introduccion
+    fichas:
+      - { id: introduccion.contenidos, fichero: contenidos.md, titulo: "Textos e imágenes de la aplicación", estado: borrador }
+      - { id: introduccion.conectar-servidor, fichero: conectar-servidor.md, titulo: "Conectar la aplicación al servidor", estado: provisional }
+      - { id: introduccion.moverse, fichero: moverse-por-la-aplicacion.md, titulo: "Moverse por la aplicación", estado: borrador }
+  - id: seguimiento
+    titulo: Seguimiento de pedidos
+    carpeta: 01-seguimiento
+    fichas:
+      - { id: seguimiento.seguir, fichero: seguir-pedido.md, titulo: "Seguir un pedido sin cuenta", estado: borrador }
+  - id: correo
+    titulo: Correo corporativo
+    carpeta: 02-correo
+    fichas:
+      - { id: correo.escribir, fichero: escribir-correo.md, titulo: "Escribir un correo", estado: borrador }
+      - { id: correo.leer, fichero: leer-correo.md, titulo: "Leer y responder un correo", estado: borrador }
+      - { id: correo.programa, fichero: programa-de-correo.md, titulo: "Leer el correo con Thunderbird u otro programa", estado: provisional }
+  - id: documentos
+    titulo: Documentos
+    carpeta: 07-documentos
+    fichas:
+      - { id: documentos.gestion, fichero: gestion-documental.md, titulo: "Guardar, ver, editar, buscar y recuperar documentos", estado: borrador }
+      - { id: documentos.sftp, fichero: sftp.md, titulo: "Subir y bajar documentos con un programa de SFTP", estado: provisional }
+  - id: usuarios
+    titulo: Usuarios y roles
+    carpeta: 05-usuarios
+    fichas:
+      - { id: usuarios.roles-y-permisos, fichero: roles-y-permisos.md, titulo: "Asignar roles y conceder permisos", estado: borrador }
+      - { id: usuarios.alta-y-baja-de-cuentas, fichero: alta-y-baja-de-cuentas.md, titulo: "Dar de alta, de baja y gestionar las cuentas del personal", estado: borrador }
+      - { id: usuarios.auditoria, fichero: auditoria.md, titulo: "Consultar la auditoría y la actividad de cada empleado", estado: provisional }
+  - id: terceros
+    titulo: Clientes y proveedores
+    carpeta: 08-terceros
+    fichas:
+      - { id: terceros.clientes-y-proveedores, fichero: clientes-y-proveedores.md, titulo: "Dar de alta y gestionar clientes y proveedores", estado: borrador }
+      - { id: terceros.solicitudes, fichero: solicitudes.md, titulo: "Revisar las solicitudes de colaboración", estado: borrador }
+  - id: marketplace
+    titulo: Marketplace
+    carpeta: 09-marketplace
+    fichas:
+      - { id: marketplace.comprar, fichero: comprar.md, titulo: "Comprar en el Marketplace", estado: provisional }
+      - { id: marketplace.devolver, fichero: devolver.md, titulo: "Devolver una compra del Marketplace", estado: provisional }
+  - id: logistica
+    titulo: Logística
+    carpeta: 10-logistica
+    fichas:
+      - { id: logistica.ordenes-de-envio, fichero: ordenes-de-envio.md, titulo: "Gestionar las órdenes de envío del Marketplace", estado: provisional }
+      - { id: logistica.articulos-del-vendedor, fichero: articulos-del-vendedor.md, titulo: "Marcar qué artículos tiene el vendedor", estado: provisional }
+  - id: rrhh
+    titulo: Recursos humanos
+    carpeta: 11-rrhh
+    fichas:
+      - { id: rrhh.plantilla, fichero: plantilla.md, titulo: "Gestionar la plantilla, los horarios y las ausencias", estado: provisional }
+      - { id: rrhh.mi-ficha, fichero: mi-ficha.md, titulo: "Consultar mi ficha y pedir vacaciones", estado: provisional }
+  - id: flota
+    titulo: Flota
+    carpeta: 12-flota
+    fichas:
+      - { id: flota.vehiculos, fichero: flota.md, titulo: "Gestionar los vehículos, el taller y las asignaciones", estado: borrador }
+      - { id: flota.mi-vehiculo, fichero: mi-vehiculo.md, titulo: "Consultar mi vehículo", estado: borrador }
+  - id: facturacion
+    titulo: Facturación
+    carpeta: 13-facturacion
+    fichas:
+      - { id: facturacion.facturas, fichero: facturacion.md, titulo: "Consultar las facturas, cobrar y rectificar", estado: borrador }
+      - { id: facturacion.mis-facturas, fichero: mis-facturas.md, titulo: "Consultar y pagar mis facturas", estado: borrador }
+  # Pendientes, según se entreguen las historias del backlog:
+  - { id: acceso, titulo: "Entrar en la aplicación y cambiar la contraseña", carpeta: 03-acceso, estado: pendiente }
+  - { id: panel, titulo: "Mi panel", carpeta: 04-panel, estado: pendiente }
+  - { id: solicitudes, titulo: "Solicitudes de colaboración", carpeta: 06-solicitudes, estado: pendiente }
